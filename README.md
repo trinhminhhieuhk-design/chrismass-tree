@@ -27,10 +27,6 @@ Các tệp **giáng sinh pc .html** và **giáng sinh điện thoại.html** là
 
 Tool xử lý nội dung ngay trong trình duyệt và tải xuống một file HTML độc lập. Nếu trình duyệt chặn tự phát nhạc, người xem có thể bật nhạc bằng nút trên thiệp.
 
-## Đưa lên GitHub
-
-Đưa README.md, tool-tao-thiep-giang-sinh.html và thiệp giáng sinh.html vào thư mục gốc của repository. Đây là các trang tĩnh nên không cần bước build. Có thể xuất bản trực tiếp bằng GitHub Pages.
-
-## Ghi chú
+#note
 
 Khi chọn nhạc riêng trong tool, dữ liệu nhạc được nhúng vào file thiệp đã tạo. File tải xuống có thể lớn hơn tùy theo kích thước bản nhạc.
